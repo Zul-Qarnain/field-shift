@@ -7,14 +7,14 @@
 | Field | Value |
 |---|---|
 | **Team Name** | **Orion** |
-| **Team Leader** | **Mohammad Shihab Hossain** · `removed` · `removed` |
+| **Team Leader** | **Mohammad Shihab Hossain** · `removed (contact via GitHub)` · `removed` |
 | **University / Organisation** | American International University-Bangladesh (AIUB) |
 | **Role** | Team Lead |
-| **Member 1** | **Sheikh Shymom Islam** · `removed` · `removed` · AIUB |
-| **Member 2** | **Roy Bipro** · `removed` · `removed` · AIUB |
-| **Member 3** | **Durjoy Saha** · `removed` · `removed` · AIUB |
-| **Member 4** | **Protiti Sahajee Prachi** · `removed` · `removed` · AIUB · **Female (Checked: Yes)** |
-| **Member 5** | **Nafiz Iqbal** · `removed` · `removed` · AIUB |
+| **Member 1** | **Sheikh Shymom Islam** · `removed (contact via GitHub)` · `removed` · AIUB |
+| **Member 2** | **Roy Bipro** · `removed (contact via GitHub)` · `removed` · AIUB |
+| **Member 3** | **Durjoy Saha** · `removed (contact via GitHub)` · `removed` · AIUB |
+| **Member 4** | **Protiti Sahajee Prachi** · `removed (contact via GitHub)` · `removed` · AIUB · **Female (Checked: Yes)** |
+| **Member 5** | **Nafiz Iqbal** · `removed (contact via GitHub)` · `removed` · AIUB |
 
 ---
 
